@@ -19,48 +19,17 @@
                 <span>Главная</span>
             </router-link>
 
-            <router-link to="/services" class="menu-item" active-class="active">
-                <i class="las la-cube"></i>
-                <span>Услуги</span>
-            </router-link>
-
-            <router-link to="/orders" class="menu-item" active-class="active">
-                <i class="las la-shopping-bag"></i>
-                <span>Мои заказы</span>
-            </router-link>
-
-            <router-link to="/files" class="menu-item" active-class="active">
-                <i class="las la-folder"></i>
-                <span>Файлы</span>
-            </router-link>
-
             <router-link to="/settings" class="menu-item" active-class="active">
                 <i class="las la-cog"></i>
                 <span>Настройки</span>
             </router-link>
 
+            <router-link to="/organisations" class="menu-item" active-class="active">
+                <i class="las la-cube"></i>
+                <span>Организации</span>
+            </router-link>
+
         </nav>
-
-        <div class="support-box">
-
-            <div class="support-box_block">
-                <i class="las la-headset"></i>
-
-                <div>
-                    <h3>Нужна помощь?</h3>
-
-                    <p>
-                        Наша поддержка на связи 24/7
-                    </p>
-                </div>
-
-            </div>
-
-
-            <button class="btn btn-full btn_light">
-                Связаться
-            </button>
-        </div>
 
     </aside>
 </template>

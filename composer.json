@@ -6,12 +6,15 @@
     "license": "MIT",
     "require": {
         "php": "^8.1",
+        "darkaonline/l5-swagger": "^8.5",
         "guzzlehttp/guzzle": "^7.2",
         "laravel/fortify": "^1.35",
         "laravel/framework": "^10.10",
         "laravel/reverb": "^1.10",
         "laravel/sanctum": "^3.3",
         "laravel/tinker": "^2.8",
+        "spatie/browsershot": "^5.4",
+        "symfony/panther": "^2.4",
         "tightenco/ziggy": "^2.6"
     },
     "require-dev": {

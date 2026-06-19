@@ -110,3 +110,6 @@
     font-size: var(--size-xs);
     margin-top: 3px;
 }
+.header-left .logo {
+    margin-right: var(--space-md);
+}

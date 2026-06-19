@@ -20,6 +20,10 @@
             <router-link to="/registration">Зарегистрироваться</router-link>
         </div>
 
+        <div class="auth__default">
+            Дефолтный email:пароль - admin@example.com:Admin
+        </div>
+
     </div>
 </template>
 
@@ -38,7 +42,6 @@ const router = useRouter()
 const { showAlert } = useAlert()
 
 async function submitLogin() {
-    
     try {
         await axios.get(route('sanctum.csrf-cookie'), { withCredentials: true })
 

@@ -11,6 +11,18 @@ import phoneMask from './directives/phoneMask'
 
 axios.defaults.withCredentials = true
 
+window.Pusher = Pusher
+window.Echo = new Echo({
+    broadcaster: 'pusher',
+    key: 'hvagh3sxq7lc0yppmjqi',
+    wsHost: 'localhost',
+    wsPort: 6001,
+    forceTLS: false,
+    disableStats: true,
+    cluster: 'mt1',
+    enabledTransports: ['ws'],
+});
+
 const app = createApp(App)
 app.use(router)
 app.use(ZiggyVue)
